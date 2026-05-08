@@ -1,0 +1,316 @@
+.skills {
+  background: linear-gradient(180deg, var(--secondary-bg) 0%, var(--primary-bg) 100%);
+  position: relative;
+  overflow: hidden;
+}
+
+.skills-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 60px;
+}
+
+.skills-orbit {
+  position: relative;
+  width: 350px;
+  height: 350px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.skills-center {
+  position: absolute;
+  width: 120px;
+  height: 120px;
+  background: linear-gradient(135deg, rgba(234, 118, 0, 0.3) 0%, rgba(234, 118, 0, 0.1) 100%);
+  border: 2px solid rgba(234, 118, 0, 0.4);
+  border-radius: 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  box-shadow: 0 0 40px rgba(234, 118, 0, 0.3);
+  animation: centerPulse 3s ease-in-out infinite;
+  z-index: 10;
+}
+
+@keyframes centerPulse {
+  0%, 100% {
+    box-shadow: 0 0 40px rgba(234, 118, 0, 0.3);
+    transform: scale(1);
+  }
+  50% {
+    box-shadow: 0 0 60px rgba(234, 118, 0, 0.5);
+    transform: scale(1.05);
+  }
+}
+
+.center-logo {
+  filter: drop-shadow(0 0 8px rgba(234, 118, 0, 0.8));
+}
+
+.center-text {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 20px;
+  font-weight: 800;
+  color: #EA7600;
+  letter-spacing: 4px;
+}
+
+.blender-orbit-item {
+  position: absolute;
+  animation: blenderOrbit 20s linear infinite;
+}
+
+@keyframes blenderOrbit {
+  from {
+    transform: rotate(0deg) translateX(140px) rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg) translateX(140px) rotate(-360deg);
+  }
+}
+
+.orbit-ring {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 320px;
+  height: 320px;
+  border: 1px dashed rgba(234, 118, 0, 0.2);
+  border-radius: 50%;
+  animation: ringRotate 30s linear infinite reverse;
+}
+
+@keyframes ringRotate {
+  from {
+    transform: translate(-50%, -50%) rotate(0deg);
+  }
+  to {
+    transform: translate(-50%, -50%) rotate(360deg);
+  }
+}
+
+.skill-orbit-card {
+  width: 100px;
+  height: 100px;
+  background: linear-gradient(135deg, rgba(234, 118, 0, 0.2) 0%, rgba(234, 118, 0, 0.05) 100%);
+  border: 2px solid rgba(234, 118, 0, 0.4);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 0 30px rgba(234, 118, 0, 0.4);
+  animation: cardFloat 4s ease-in-out infinite;
+}
+
+@keyframes cardFloat {
+  0%, 100% {
+    transform: translateY(0) scale(1);
+  }
+  50% {
+    transform: translateY(-10px) scale(1.05);
+  }
+}
+
+.blender-icon {
+  filter: drop-shadow(0 0 10px rgba(234, 118, 0, 0.8));
+}
+
+.orbit-glow {
+  position: absolute;
+  width: 80px;
+  height: 80px;
+  background: #EA7600;
+  opacity: 0.2;
+  filter: blur(20px);
+  border-radius: 50%;
+}
+
+.orbit-particles {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+}
+
+.orbit-particle {
+  position: absolute;
+  width: 4px;
+  height: 4px;
+  background: #EA7600;
+  border-radius: 50%;
+  opacity: 0.6;
+}
+
+.op-1 { top: 20%; left: 30%; animation: particlePulse 3s ease-in-out infinite; }
+.op-2 { top: 35%; right: 20%; animation: particlePulse 3s ease-in-out infinite 0.5s; }
+.op-3 { bottom: 25%; left: 15%; animation: particlePulse 3s ease-in-out infinite 1s; }
+.op-4 { bottom: 40%; right: 35%; animation: particlePulse 3s ease-in-out infinite 1.5s; }
+.op-5 { top: 60%; left: 10%; animation: particlePulse 3s ease-in-out infinite 2s; }
+.op-6 { top: 15%; right: 40%; animation: particlePulse 3s ease-in-out infinite 0.3s; }
+.op-7 { bottom: 15%; right: 15%; animation: particlePulse 3s ease-in-out infinite 0.8s; }
+.op-8 { top: 45%; left: 5%; animation: particlePulse 3s ease-in-out infinite 1.2s; }
+
+@keyframes particlePulse {
+  0%, 100% {
+    opacity: 0.3;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.8;
+    transform: scale(1.5);
+  }
+}
+
+.blender-showcase {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.showcase-badge {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  background: linear-gradient(135deg, rgba(234, 118, 0, 0.15) 0%, rgba(234, 118, 0, 0.05) 100%);
+  border: 1px solid rgba(234, 118, 0, 0.3);
+  border-radius: 16px;
+  padding: 20px 32px;
+  transition: all 0.4s ease;
+}
+
+.showcase-badge:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 40px rgba(234, 118, 0, 0.3);
+}
+
+.badge-icon {
+  filter: drop-shadow(0 0 8px rgba(234, 118, 0, 0.5));
+  animation: iconRotate 10s linear infinite;
+}
+
+@keyframes iconRotate {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.badge-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.badge-title {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 22px;
+  font-weight: 700;
+  color: #EA7600;
+}
+
+.badge-subtitle {
+  font-size: 12px;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.badge-rings {
+  position: absolute;
+  top: 50%;
+  right: -20px;
+  transform: translateY(-50%);
+}
+
+.badge-ring {
+  position: absolute;
+  border: 1px solid rgba(234, 118, 0, 0.3);
+  border-radius: 50%;
+  animation: badgeRingPulse 3s ease-in-out infinite;
+}
+
+.ring-1 {
+  width: 30px;
+  height: 30px;
+  top: -15px;
+  right: 0;
+}
+
+.ring-2 {
+  width: 50px;
+  height: 50px;
+  top: -25px;
+  right: -10px;
+  animation-delay: 0.5s;
+}
+
+@keyframes badgeRingPulse {
+  0%, 100% {
+    opacity: 0.3;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.6;
+    transform: scale(1.1);
+  }
+}
+
+.showcase-text {
+  font-size: 16px;
+  color: var(--text-secondary);
+  text-align: center;
+  max-width: 300px;
+}
+
+@media (max-width: 640px) {
+  .skills-orbit {
+    width: 280px;
+    height: 280px;
+  }
+
+  .skills-center {
+    width: 100px;
+    height: 100px;
+  }
+
+  .center-text {
+    font-size: 16px;
+  }
+
+  .center-logo {
+    width: 40px;
+    height: 40px;
+  }
+
+  .skill-orbit-card {
+    width: 80px;
+    height: 80px;
+  }
+
+  .blender-icon {
+    width: 45px;
+    height: 45px;
+  }
+
+  .orbit-ring {
+    width: 250px;
+    height: 250px;
+  }
+
+  .badge-title {
+    font-size: 18px;
+  }
+
+  .showcase-badge {
+    padding: 16px 24px;
+  }
+}
